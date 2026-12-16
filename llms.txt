@@ -1,17 +1,12 @@
 # Duzgo Soft (Duzgo OÜ)
 
-> Duzgo Soft is a European software brand operated by Duzgo OÜ (Republic of Estonia), building privacy-first browser utilities and automated cloud accounting software.
+> Duzgo Soft is operated by Duzgo OÜ in Estonia. It provides web utilities and business software.
 
-## Core Products
-
-- **Duzgo Utility Tools Hub** (https://tools.duzgosoft.com/): 74+ free client-side web tools for PDF editing, merging, splitting, compression, OCR, local AI background removal, batch image/audio conversion, developer JSON/JWT/YAML formatting, and disposable temporary email. All document processing runs locally in the user's browser without permanent server storage.
-- **Duzgo Suites Accounting** (https://duzgosoft.com/suites): Automated cloud accounting, double-entry bookkeeping, EU VAT invoicing, and recurring billing software for freelancers and growing businesses.
-
-## Key Pages & Support
-
-- Home: https://duzgosoft.com/
-- About Duzgo OÜ: https://duzgosoft.com/about
-- Support Center: https://duzgosoft.com/support (Email: support@duzgosoft.com)
-- GDPR Privacy Policy: https://duzgosoft.com/privacy
-- Terms & Conditions: https://duzgosoft.com/terms
-- Refund & Cookie Policy: https://duzgosoft.com/policies
+- [Duzgo Utility Tools Hub](https://tools.duzgosoft.com/): PDF, image, developer, and other online utilities.
+- [Duzgo Suites](https://suites.duzgosoft.com/): Cloud accounting software.
+- [About](https://duzgosoft.com/about): Company and product information.
+- [Support](https://duzgosoft.com/support): Duzgo Soft customer and technical support.
+- [Privacy Policy](https://duzgosoft.com/privacy)
+- [Terms & Conditions](https://duzgosoft.com/terms)
+- [Refund & Cookie Policy](https://duzgosoft.com/policies)
+- [FAQ & Popular Tools](https://duzgosoft.com/faq)
