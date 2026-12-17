@@ -25,7 +25,7 @@ header { border-bottom: 1px solid var(--border); padding: 16px 0; background: #f
 .hero { text-align: center; margin-bottom: 48px; }
 h1 { font-size: clamp(2rem, 4.5vw, 3.1rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; margin-bottom: 16px; color: var(--text); }
 .subtitle { color: var(--muted); font-size: 1.1rem; max-width: 680px; margin: 0 auto; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; }
 .card:hover { border-color: var(--red); }
 .badge-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; font-size: 0.78rem; font-weight: 700; }
@@ -63,3 +63,13 @@ a.brand, a.nav-btn, a.back-btn { text-decoration: none; }
 :is(a, button, input, select, textarea):focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 footer :focus-visible { outline-color: var(--bg); }
 .popular-tool-link { padding: 8px 14px; background: #ecfdf5; color: var(--red); border: 1px solid #a7f3d0; border-radius: 8px; text-decoration: none; font-size: 13px; font-weight: 600; }
+
+@media (max-width: 46rem) {
+  .grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 37.5rem) {
+  header { position: static; }
+  .nav-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; gap: 8px; }
+  .nav-btn { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 10px; }
+  .card { padding: 22px; }
+}
