@@ -29,12 +29,22 @@ fetch(url, {
 method: "POST",
 headers: { "Content-Type": "application/json" },
 body: JSON.stringify({ ticketId: ticketId, name: name, email: email, product: product, message: msg })
-}).catch(function () { return null; }).finally(function () {
+}).then(function (response) {
+if (!response.ok) throw new Error("Support service returned an error");
+return response.json();
+}).then(function (result) {
+if (!result || result.ok !== true || result.ticketId !== ticketId) {
+throw new Error("Support receipt was not confirmed");
+}
+box.style.display = "block";
+box.textContent = "Ticket submitted: " + ticketId;
+document.getElementById("support-form").reset();
+}).catch(function () {
+box.style.display = "block";
+box.textContent = "We couldn’t confirm delivery. Your details are still here. Try again or email support@duzgosoft.com.";
+}).finally(function () {
 btn.disabled = false;
 btn.textContent = "Submit Support Ticket →";
-box.style.display = "block";
-box.innerHTML = "<strong>✔ Ticket Number: " + ticketId + "</strong>";
-document.getElementById("support-form").reset();
 });
 }
 // Preserve links shared before the site switched to real page URLs.
