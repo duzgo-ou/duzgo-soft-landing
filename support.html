@@ -66,7 +66,8 @@
 </div>
 <div class="field">
 <label for="sup-message">Ticket Details</label>
-<textarea id="sup-message" rows="5" placeholder="Describe your question, issue, or software request..." required></textarea>
+<p id="sup-message-help">Use sample details. Don’t include passwords, recovery keys, payment details, or customer information.</p>
+<textarea id="sup-message" aria-describedby="sup-message-help" rows="5" placeholder="Describe your question, issue, or software request..." required></textarea>
 </div>
 <button type="submit" id="sup-btn" class="btn">Submit Support Ticket →</button>
 </form>
