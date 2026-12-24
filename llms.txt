@@ -4,6 +4,8 @@
 
 - [Duzgo Utility Tools Hub](https://tools.duzgosoft.com/): PDF, image, developer, and other online utilities.
 - [Duzgo Suites](https://suites.duzgosoft.com/): Cloud accounting software.
+- [Invoice Studio](https://invoice.duzgosoft.com/): Create invoices and download a PDF.
+- [Email Studio](https://email.duzgosoft.com/): Draft, preview and export email campaigns; no sending.
 - [About](https://duzgosoft.com/about): Company and product information.
 - [Support](https://duzgosoft.com/support): Duzgo Soft customer and technical support.
 - [Privacy Policy](https://duzgosoft.com/privacy)
