@@ -12,10 +12,13 @@ var trap = document.getElementById("sup-trap");
 if (trap && trap.value !== "") return;
 var btn = document.getElementById("sup-btn");
 var box = document.getElementById("ticket-result");
-var name = cleanInput(document.getElementById("sup-name").value);
-var email = cleanInput(document.getElementById("sup-email").value).toLowerCase();
-var product = cleanInput(document.getElementById("sup-product").value);
-var msg = cleanInput(document.getElementById("sup-message").value);
+if (btn.disabled) return;
+var fields = ["sup-name", "sup-email", "sup-product", "sup-message"];
+var submitted = fields.map(function (id) { return document.getElementById(id).value; });
+var name = cleanInput(submitted[0]);
+var email = cleanInput(submitted[1]).toLowerCase();
+var product = cleanInput(submitted[2]);
+var msg = cleanInput(submitted[3]);
 if (!name || !isValidEmail(email) || msg.length < 2) {
 box.style.display = "block";
 box.innerHTML = "<strong style=\"color:#b91c1c;\">Please enter a valid email address and message before submitting.</strong>";
@@ -37,8 +40,15 @@ if (!result || result.ok !== true || result.ticketId !== ticketId) {
 throw new Error("Support receipt was not confirmed");
 }
 box.style.display = "block";
+var unchanged = fields.every(function (id, index) {
+return document.getElementById(id).value === submitted[index];
+});
 box.textContent = "Ticket submitted: " + ticketId;
+if (unchanged) {
 document.getElementById("support-form").reset();
+} else {
+box.textContent += ". Your newer edits have not been sent.";
+}
 }).catch(function () {
 box.style.display = "block";
 box.textContent = "We couldn’t confirm delivery. Your details are still here. Try again or email support@duzgosoft.com.";
